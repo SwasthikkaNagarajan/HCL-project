@@ -1,0 +1,5 @@
+# Shares the Ubuntu data folder with the container that runs the tasks
+services:
+  scheduler:
+    volumes:
+      - ./data:/usr/local/airflow/data:rw
